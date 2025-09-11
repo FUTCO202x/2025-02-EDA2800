@@ -1,15 +1,14 @@
+
 package service;
 
 import java.util.ArrayList;
 import java.util.List;
-
+import domain.Cuenta;
 import domain.Ahorro;
 import domain.Corriente;
-import domain.Cuenta;
 
 public class ServiceCuenta implements IServiceCuenta {
-
-    private final List<Cuenta> cuentas = new ArrayList<>();
+    private List<Cuenta> cuentas = new ArrayList<>();
 
     public ServiceCuenta() {
         cuentas.add(new Ahorro("1001", 123, 1500.00,"2024-09-22"));
@@ -41,4 +40,18 @@ public class ServiceCuenta implements IServiceCuenta {
         return cuentas;
     }
 
+    @Override
+    public void agregarCuenta(Cuenta cuenta) {
+        cuentas.add(cuenta);
+    }
+
+    @Override
+    public Cuenta buscarPorNumeroCuenta(String numeroCuenta) {
+        for (Cuenta c : cuentas) {
+            if (c.getNumeroCuenta().equals(numeroCuenta)) {
+                return c;
+            }
+        }
+        return null;
+    }
 }
