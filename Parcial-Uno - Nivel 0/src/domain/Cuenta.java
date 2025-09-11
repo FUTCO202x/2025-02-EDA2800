@@ -11,4 +11,16 @@ public class Cuenta {
         this.saldoActual = saldoActual;
     }  
 
+    public String getNumeroCuenta() { 
+        return numeroCuenta; 
+    }
+
+    public long getDniCliente() {  
+        return dniCliente; 
+    }
+    public double getSaldoActual() {
+        return saldoActual; 
+    }
+
+
 }
