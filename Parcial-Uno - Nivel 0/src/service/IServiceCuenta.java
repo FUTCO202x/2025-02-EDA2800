@@ -11,3 +11,4 @@ public interface IServiceCuenta {
     void retirarDinero(String numeroCuenta,double retiro); // NO Implementar
     void ingresarDinero(String numeroCuenta,double ingreso); // NO Implementar
 }
+
