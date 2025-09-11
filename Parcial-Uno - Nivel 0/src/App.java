@@ -1,4 +1,4 @@
-//
+// estudiantes: juan david reyes mena // 
 
 import java.util.List;
 import java.util.Scanner;
