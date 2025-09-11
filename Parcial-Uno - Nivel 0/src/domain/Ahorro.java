@@ -1,13 +1,26 @@
 package domain;
 
-public class Ahorro extends Cuenta{
+public class Ahorro extends Cuenta {
     private String fechaCreacion;
-
 
     public Ahorro(String numeroCuenta, long dniCliente, double saldoActual, String fechaCreacion) {
         super(numeroCuenta, dniCliente, saldoActual);
         this.fechaCreacion = fechaCreacion;
     }
 
-    
+    public String getFechaCreacion() {
+        return fechaCreacion;
+    }
+
+   
+
+    @Override
+    public String toString() {
+        return "Ahorro{" +
+                "numeroCuenta='" + getNumeroCuenta() + '\'' +
+                ", fechaCreacion='" + getFechaCreacion() + '\'' +
+                ", dniCliente=" + getDniCliente() +
+                ", saldoActual=" + getSaldo() +
+                '}';
+    }
 }
