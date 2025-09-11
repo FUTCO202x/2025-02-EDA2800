@@ -7,6 +7,7 @@ import domain.Ahorro;
 import domain.Corriente;
 import domain.Cuenta;
 
+
 public class ServiceCuenta implements IServiceCuenta {
 
     private final List<Cuenta> cuentas = new ArrayList<>();
@@ -39,6 +40,29 @@ public class ServiceCuenta implements IServiceCuenta {
     @Override
     public List<Cuenta> obtenerCuentas() {
         return cuentas;
+    }
+
+    @Override
+    public Cuenta obtenernumeroCuenta(String numeroCuenta) {
+        for (Cuenta cuenta : cuentas){
+            if (cuenta.getNumeroCuenta().equals(numeroCuenta)){
+                return cuenta;
+            }      
+        }
+
+        return null;
+    }
+
+    @Override
+    public void crearCuenta(Cuenta cuenta) {
+    }
+
+    @Override
+    public void retirarDinero(String numeroCuenta,double retiro) {
+    }
+
+    @Override
+    public void ingresarDinero(String numeroCuenta,double ingreso) {
     }
 
 }
