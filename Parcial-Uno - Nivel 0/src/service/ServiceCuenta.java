@@ -41,4 +41,29 @@ public class ServiceCuenta implements IServiceCuenta {
         return cuentas;
     }
 
+    @Override
+    public Cuenta obtenernumeroCuenta(String numeroCuenta) {
+        for(Cuenta c: cuentas){
+            System.out.println(c.getNumeroCuenta());
+        }
+        throw new UnsupportedOperationException("Unimplemented method 'obtenernumeroCuenta'");
+    }
+
+    @Override
+    public void crearCuenta(Cuenta cuenta) {
+        cuentas.add(cuenta);
+    }
+
+    @Override
+    public void retirarDinero(String numeroCuenta, double retiro) {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'retirarDinero'");
+    }
+
+    @Override
+    public void ingresarDinero(String numeroCuenta, double ingreso) {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'ingresarDinero'");
+    }
+
 }
