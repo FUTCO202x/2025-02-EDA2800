@@ -1,11 +1,10 @@
 package service;
 
-import java.util.ArrayList;
-import java.util.List;
-
 import domain.Ahorro;
 import domain.Corriente;
 import domain.Cuenta;
+import java.util.ArrayList;
+import java.util.List;
 
 public class ServiceCuenta implements IServiceCuenta {
 
@@ -39,6 +38,31 @@ public class ServiceCuenta implements IServiceCuenta {
     @Override
     public List<Cuenta> obtenerCuentas() {
         return cuentas;
+    }
+
+    @Override
+    public Cuenta obtenernumeroCuenta(String numeroCuenta) {
+       for (Cuenta cuenta : cuentas) {
+           if (cuenta.getNumeroCuenta().equals(numeroCuenta)) {
+               return cuenta;
+           }
+       }
+       return null;
+    }
+
+    @Override
+    public void crearCuenta(Cuenta cuenta) {
+        cuentas.add(cuenta);
+    }
+
+    @Override
+    public void retirarDinero(String numeroCuenta, double retiro) {
+        throw new UnsupportedOperationException("Not supported yet.");
+    }
+
+    @Override
+    public void ingresarDinero(String numeroCuenta, double ingreso) {
+        throw new UnsupportedOperationException("Not supported yet.");
     }
 
 }

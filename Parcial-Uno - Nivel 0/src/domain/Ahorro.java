@@ -9,5 +9,17 @@ public class Ahorro extends Cuenta{
         this.fechaCreacion = fechaCreacion;
     }
 
-    
+    public Ahorro() {
+        super(null, 0, 0);
+    }
+
+    public String getFechaCreacion() {
+        return fechaCreacion;
+    }
+
+    @Override
+    public String toString() {
+        return super.toString();
+    }
+
 }
