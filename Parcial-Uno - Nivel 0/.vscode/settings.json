@@ -1,7 +1,15 @@
 {
+    // ... Otras configuraciones de Java ...
     "java.project.sourcePaths": ["src"],
     "java.project.outputPath": "bin",
     "java.project.referencedLibraries": [
-        "lib/**/*.jar"
-    ]
+        "lib//*.jar",
+        "/lib/*.jar"
+    ],
+    "files.exclude": {
+        "/.classpath": true,
+        "/.project": true,
+        "/bin": true,
+        "**/*.class": true // Oculta todos los archivos .class en cualquier carpeta
+    }
 }
