@@ -7,6 +7,8 @@ public class App {
     private static AccountService accountService= new AccountService(); // Repositorio nulo para este ejemplo
 
     public static void main(String[] args) throws Exception {
+
+        System.out.println("hola Mundo");
         try (Scanner sc = new Scanner(System.in)) {
             boolean running = true;
             while (running) {
