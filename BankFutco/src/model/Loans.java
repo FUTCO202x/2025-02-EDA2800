@@ -64,4 +64,10 @@ public class Loans {
 	public void setOutstandingAmt(BigDecimal outstandingAmt) {
 		this.outstandingAmt = outstandingAmt;
 	}
+
+	@Override
+	public String toString() {
+		return "Cards [Date = " + date + ", Type=" + type + ", TotalLoan = " + totalLoan + ", AmoutnPaid ="
+				+ amountPaid + ", OutstandingAmt=" + outstandingAmt + "]";
+	}
 }
