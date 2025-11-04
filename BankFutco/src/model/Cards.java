@@ -63,4 +63,13 @@ public class Cards {
 	public void setAvailable(BigDecimal available) {
 		this.available = available;
 	}
+
+@Override
+	public String toString() {
+		return "Cards [cardNumber=" + cardNumber + ", type=" + type + ", totalLimit=" + totalLimit + ", amountUsed="
+				+ amountUsed + ", available=" + available  + "]";
+	}
+
+	
 }
+
