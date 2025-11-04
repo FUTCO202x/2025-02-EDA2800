@@ -64,4 +64,10 @@ public class Balance {
 	public void setClosingBalance(BigDecimal closingBalance) {
 		this.closingBalance = closingBalance;
 	}
+
+	@Override
+	public String toString() {
+		return "Balance [date=" + date + ", description=" + description + ", cashIn=" + cashIn + ", cashOut="
+				+ cashOut + ", closingBalance=" + closingBalance  + "]";
+	}
 }
