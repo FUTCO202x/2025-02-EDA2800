@@ -18,6 +18,7 @@ public class LoansService implements ILoansService {
 
     public LoansService(LoansRepository repository){
         this.repository = repository;
+        
     }
 
     @Override
