@@ -1,5 +1,5 @@
 package services;
 
-public class BalanceService  {
-
+public class BalanceService {
+    // Implementation of BalanceService
 }
