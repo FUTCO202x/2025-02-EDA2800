@@ -6,13 +6,15 @@ import java.time.LocalDate;
 public class Balance {
 	// Atributos
 	private LocalDate date;
+	
+
 	private String description;
 	private BigDecimal cashIn;
 	private BigDecimal cashOut;
 	private BigDecimal closingBalance;
 
 	// Constructor vacío
-	public Balance() {
+	public Balance(String id, double amount) {
 	}
 
 	// Constructor con todos los campos
@@ -63,5 +65,12 @@ public class Balance {
 
 	public void setClosingBalance(BigDecimal closingBalance) {
 		this.closingBalance = closingBalance;
+	}
+
+
+	@Override
+	public String toString() {
+		return "Balance [date=" + date + ", description=" + description + ", cashIn=" + cashIn + ", cashOut=" + cashOut
+				+ ", closingBalance=" + closingBalance + "]";
 	}
 }
