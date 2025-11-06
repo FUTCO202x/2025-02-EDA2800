@@ -1,1 +1,1 @@
-# 2025-02-EDA2800-Private
+clonar solo en una carpeta q puede ser documentos, imagenes, descargas 
